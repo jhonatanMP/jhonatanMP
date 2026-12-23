@@ -78,6 +78,8 @@
 
 | Projeto | Cliente | Stack | Destaque |
 |---|---|---|---|
+| **DeckLens** | Pessoal | Web app, notificações, gamificação | SaaS para a comunidade de Pokémon TCG |
+| **Vaelis** | Pessoal / OctaWave | Sintetizador de áudio, Hotmart, Stripe | LP de venda com multi-pagamento e gatilho para afiliados |
 | **Layer Connection** | Layer Up (SaaS próprio) | Next.js, Supabase, Vercel, Pagar.me | LMS + venda de ingressos com split financeiro e QR Code |
 | **Fãs por Natureza** | Grupo Boticário | Next.js, Supabase, Resend, Vercel | Plataforma gamificada AI-First com ranking em tempo real |
 | **Diagnóstico de Maturidade IA** | TOTVS | Next.js, MySQL, Salesforce CRM | Diagnóstico com IA, rastreamento UTM e geração de PDF |
@@ -91,4 +93,4 @@
 
 ---
 
-![Snake animation](https://raw.githubusercontent.com/jhonatanMP/jhonatanMP/output/github-contribution-grid-snake-dark.svg)
+![Snake animation](https://raw.githubusercontent.com/jhonatanMP/jhonatanMP/output/github-contribution-grid-snake.svg)
