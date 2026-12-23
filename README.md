@@ -1,59 +1,94 @@
-<h1 align="center" >Fala Dev eu sou o Jhonatan bem vindo ao meu Github  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
+<h1 align="center">Fala! Sou o Jhonatan Machado 👋</h1>
+<h3 align="center">Tech Lead · Full-Stack Developer · AI-First Engineering</h3>
+<p align="center">Next.js · Node.js · React · TypeScript · Python · Arquitetura de IA</p>
 
-## 💡 Sobre mim :
- - *Me chamo Jhonatan Machado e sou de São Paulo* 
-
- - *Cursei sistemas para internet na universidade UniBTA* 
- 
- - *Apaixonado por Desenvolvimento Web, em especial por Front End 💙* 
- 
- - *Possuo um blog onde procuro deixar todo meu conhecimento que se chama [AbanuDigital](https://abanudigital.com.br/)*
- 
- - *Sou Gerente de Técnologia na [LayerUp](https://www.layerup.com.br/) 🚀*
- 
- #
- 
- <div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/devjhonatanmachado/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
   <a href="https://github.com/jhonatanMP">
+    <img src="https://img.shields.io/badge/-Github-%23333?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:jhonatanmachado8@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-ff9800?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/jhowwmac/" target="_blank">
+    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://jhonatanmp.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-7289DA?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 💡 Sobre mim
+
+- 🏙️ Poá, São Paulo — **+10 anos** construindo produtos digitais
+- 🚀 **Tech Lead & Full-Stack Developer** na [Layer Up](https://www.layerup.com.br/) — entregando projetos para iFood, Grupo Boticário, Vivo, TOTVS e outros
+- 🤖 Especialista em **Engenharia AI-First** e orquestração multi-agente (Cursor, Orca, Claude Code, Gemini, Ollama)
+- 🏗️ Arquiteto de plataformas **SaaS**, sistemas **Headless/API-First** e infraestrutura em nuvem (**AWS, DigitalOcean, Vercel**)
+- 🎓 Pós-graduando em **Cyber Offensive & Red Team Operations** — Impacta Tecnologia
+
+---
+
+## 🔮 Stack Técnica
+
+### Front-End & Mobile
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45" title="Next.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" title="React / React Native"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" width="45" title="JavaScript ES6+"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="45" title="TypeScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" title="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" title="CSS3"/>
+</div>
+
+### Back-End, Dados & Integrações
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" title="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" title="PostgreSQL / Supabase"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" title="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg" width="45" title="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" width="45" title="Laravel"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" width="45" title="WordPress Headless"/>
+</div>
+
+### Cloud, DevOps & Segurança
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" title="AWS (EC2, S3, EBS, Load Balancer)"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" title="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" title="Linux Server"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" title="GitHub Actions / CI-CD"/>
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div>
   <img height="180em" width="49%" src="https://github-readme-stats.vercel.app/api?username=jhonatanMP&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
   <img height="180em" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhonatanMP&layout=compact&langs_count=7&theme=tokyonight"/>
 </div>
- 
- ## 🔮 Minha Stack
- Essas são algumas das tecnologias que uso no dia a dia
 
-<div>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" width="50"/> 
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" width="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg"  width="50"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg" width="50"/>          
-</div>
+---
 
-## :speech_balloon: Vamos conversar  
+## 🏆 Cases em destaque
 
-Você pode me encontrar em qualquer uma das minhas redes sociais abaixo! 
+| Projeto | Cliente | Stack | Destaque |
+|---|---|---|---|
+| **Layer Connection** | Layer Up (SaaS próprio) | Next.js, Supabase, Vercel, Pagar.me | LMS + venda de ingressos com split financeiro e QR Code |
+| **Fãs por Natureza** | Grupo Boticário | Next.js, Supabase, Resend, Vercel | Plataforma gamificada AI-First com ranking em tempo real |
+| **Diagnóstico de Maturidade IA** | TOTVS | Next.js, MySQL, Salesforce CRM | Diagnóstico com IA, rastreamento UTM e geração de PDF |
+| **iFood Move** | iFood | WordPress, PHP-FPM | 3 edições consecutivas de alta visibilidade |
+| **Blog de Carreiras** | Vivo | DigitalOcean, OpenLiteSpeed | Hardening, firewall e mitigação de ataques |
+| **SM Educação** | Grupo SM | WordPress Headless + React Native | Portal + app mobile (App Store & Google Play) |
+| **SaaS Multi-LLM** | Confidencial (NDA) | Next.js, Supabase, AWS, AI Gateway | Orquestração multi-agente com balanceamento em nuvem |
+| **Automação iFood Expansão** | iFood | Node.js, Python, LLMs | Qualificação de cidades e orçamento de marketing automatizados |
 
-<div>
-<a href="https://github.com/jhonatanMP">
-  <img src="https://img.shields.io/badge/-Github-%23333?style=for-the-badge&logo=github&logoColor=white" target="_blank">
-</a>  
-<a href="https://www.instagram.com/jhowwmac/" target="_blank">
-  <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-</a>
-<a href="https://abanudigital.com.br/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-7289DA?style=for-the-badge&logo=googlechrome&logoColor=white" target="_blank">
-</a>
-<a href="mailto:jhonatanmachado8@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-ff9800?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-</a>  
-<a href="https://www.linkedin.com/in/jhonatan-machado-6a215b95/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>
-</div>
- 
-#
+> 🔗 **[Ver portfólio completo →](https://jhonatanmp.github.io)**
+
+---
 
 ![Snake animation](https://github.com/jhonatanMP/jhonatanMP/blob/output/github-contribution-grid-snake.svg)
