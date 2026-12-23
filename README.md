@@ -15,7 +15,7 @@
   <a href="https://www.instagram.com/jhonatanmachado.dev/" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
-  <a href="https://jhonatanmp.github.io" target="_blank">
+  <a href="https://jhonatanmp.github.io/jhonatanMP/" target="_blank">
     <img src="https://img.shields.io/badge/Portfólio-7289DA?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
@@ -89,7 +89,7 @@
 | **SaaS Multi-LLM** | Confidencial (NDA) | Next.js, Supabase, AWS, AI Gateway | Orquestração multi-agente com balanceamento em nuvem |
 | **Automação iFood Expansão** | iFood | Node.js, Python, LLMs | Qualificação de cidades e orçamento de marketing automatizados |
 
-> 🔗 **[Ver portfólio completo →](https://jhonatanmp.github.io)**
+> 🔗 **[Ver portfólio completo →](https://jhonatanmp.github.io/jhonatanMP/)**
 
 ---
 
