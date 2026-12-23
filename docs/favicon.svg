@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JM">
+  <rect width="64" height="64" rx="14" fill="#07090D"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F4F7FB">JM</text>
+  <rect x="16" y="44" width="32" height="3" rx="1.5" fill="#22D3EE"/>
+</svg>
